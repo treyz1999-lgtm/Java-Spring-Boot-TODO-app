@@ -59,7 +59,12 @@ database and a responsive dark-themed interface.
 
 ## Prerequisites
 
-Install or configure:
+### Option 1: Docker (Recommended)
+
+- Docker Desktop or Docker Engine 20.10+
+- No JDK, Node.js, or IDE required
+
+### Option 2: Local Development
 
 - JDK 26
 - Node.js 22.12 or newer; Node.js 24 is recommended
@@ -67,6 +72,53 @@ Install or configure:
 
 The backend contains Maven Wrapper scripts, so a separate Maven installation
 is not normally required.
+
+## Quick Start with Docker
+
+### Run Both Services
+
+From the project root, start the entire application with a single command:
+
+```bash
+docker compose up -d
+```
+
+This builds and starts:
+- **Backend API**: http://localhost:8080/api/v1/tasks
+- **Frontend UI**: http://localhost:80 (or http://localhost)
+
+### Verify Services
+
+```bash
+# Check running containers
+docker compose ps
+
+# View logs
+docker compose logs -f backend    # Backend logs
+docker compose logs -f frontend   # Frontend logs
+docker compose logs -f            # All logs
+```
+
+### Stop Services
+
+```bash
+docker compose down
+```
+
+### Rebuild Images
+
+If you make changes to the source code:
+
+```bash
+docker compose build
+docker compose up -d
+```
+
+### View Image Sizes
+
+```bash
+docker images javatodoapp-*
+```
 
 ## Running the Backend
 
@@ -209,3 +261,67 @@ npm.cmd run build
 Tasks are stored only in the H2 in-memory database. All task data is deleted
 when the Spring Boot application stops or restarts. External database support
 and persistent storage are outside the Version 1 scope.
+
+## Docker Architecture
+
+### Images
+
+- **javatodoapp-backend**: Multi-stage Maven build (155MB) → JRE runtime
+  - Builder stage compiles Spring Boot application
+  - Runtime stage includes only JRE and compiled JAR
+  - Exposes port 8080
+
+- **javatodoapp-frontend**: Multi-stage Node.js build (26.1MB) → Nginx runtime
+  - Builder stage installs dependencies and runs Vite build
+  - Runtime stage includes only Nginx and static assets
+  - Exposes port 80
+
+### Networking
+
+- Both services run on a shared Docker network (`todo-network`)
+- Frontend reaches backend via hostname `backend:8080` (internal network)
+- Health checks ensure service readiness before dependent services start
+
+### Build Optimization
+
+- **Layer caching**: Dependencies installed separately from source for faster rebuilds
+- **.dockerignore**: Excludes git, node_modules, dist, and IDE files from build context
+- **Multi-stage builds**: Production images contain only runtime requirements
+
+## Troubleshooting
+
+### Port Already in Use
+
+If port 8080 (backend) or 80 (frontend) is in use, edit `docker-compose.yml`:
+
+```yaml
+services:
+  backend:
+    ports:
+      - "8888:8080"  # Map host 8888 to container 8080
+  frontend:
+    ports:
+      - "3000:80"    # Map host 3000 to container 80
+```
+
+Then access frontend at http://localhost:3000.
+
+### Services Won't Start
+
+```bash
+# Check health status
+docker compose ps
+
+# View error logs
+docker compose logs backend
+docker compose logs frontend
+
+# Full reset (removes images and volumes)
+docker compose down -v
+docker system prune -a
+docker compose up -d
+```
+
+### Frontend Can't Reach Backend
+
+The frontend automatically connects to `http://backend:8080/api/v1/tasks` within the Docker network. If accessing from outside the container (browser), use `http://localhost:8080/api/v1/tasks`.
