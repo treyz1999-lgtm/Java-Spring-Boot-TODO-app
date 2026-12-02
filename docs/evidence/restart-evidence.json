@@ -1,0 +1,16 @@
+﻿{
+    "schemaVersion":  1,
+    "utc":  "2026-12-02T19:27:14.1806458Z",
+    "layer":  "real loopback HTTP, two separate jar JVM processes",
+    "initialTasks":  0,
+    "createHttpStatus":  201,
+    "tasksBeforeRestart":  1,
+    "tasksAfterRestart":  0,
+    "passed":  true,
+    "database":  "same named in-memory H2 URL in each JVM",
+    "limitations":  [
+                        "Only harness-created fixture processes are stopped. Abrupt Stop-Process, not graceful shutdown.",
+                        "Confirms in-memory lifetime, not durable storage or browser refresh behavior.",
+                        "Port is dynamically selected with a small allocation race; no Docker/browser verification."
+                    ]
+}

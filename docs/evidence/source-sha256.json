@@ -1,0 +1,22 @@
+{
+  "backend\\src\\main\\java\\com\\ltd\\task\\TaskApplication.java": "8DC00FFB074AE75935306D23789A4F1C5AD000AC5746557BDE078B650B83885C",
+  "backend\\src\\main\\java\\com\\ltd\\task\\common\\error\\ApiErrorResponse.java": "6C5E8820EEF6CA7D942B79F06944E75ED9C84E87705585FED0DB95F53C876DE8",
+  "backend\\src\\main\\java\\com\\ltd\\task\\common\\error\\GlobalExceptionHandler.java": "71C6788E49C6E1A886BB2B26A2985B8F7A9B2D318AC8F9D10C7E8CEF4C0EB07A",
+  "backend\\src\\main\\java\\com\\ltd\\task\\config\\WebConfig.java": "B6E8013E7B0D85A06AF4356A628151966223F72CAF4655D70328D79E230A6C24",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\controller\\TaskController.java": "78F5236D6D7B7FBF0676FAC43FD6589A76FC0FEA2436E65830533DBA9ACFEA23",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\domain\\Task.java": "2EC1545D6F6FC104FBDA62BBCC70297665D186AB1757346614509EBCCBC646FD",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\domain\\TaskPriority.java": "58F8FBED71972ED899810FC377D8F57BB993CF168BCA31C3527F915276D64F6D",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\domain\\TaskStatus.java": "B46BEC63BA9B325AE38EDA99898080D5817E9AA352DB567D7B6E8D46014AB1EE",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\dto\\CreateTaskRequest.java": "C8AF1F8B4CFABB9C82987D020AF51CBE23F512617E4CA6DA841CAF591ED04F2B",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\dto\\TaskResponse.java": "4C7ED0C0FA2F40B82009A1D4D5D0B4A467A37F32A34D1E6DA238F679C6A47A1A",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\dto\\UpdateTaskRequest.java": "E84911BA16EFEE322FF3FEDD2A378FF28EFFBA71308BAF614C17B9575FF89BD1",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\exception\\TaskNotFoundException.java": "7C7259662A7D20A1F85D7F393D7A54CD64530A281BDA88BBE90CE9F5B74F7325",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\repository\\TaskRepository.java": "C4E9F1C61CCECCCE2510EC3855BBD3FF3EC205B6E9FB0C852AB380BCF9B6B87B",
+  "backend\\src\\main\\java\\com\\ltd\\task\\task\\service\\TaskService.java": "A123C8A227B710B9AE14305A811B1EB3EBA3D0A3682A38CBA709CEDCE409C78F",
+  "backend\\src\\test\\java\\com\\ltd\\task\\TaskApplicationTests.java": "4A22495C0B647084FC484A64E96067308901A59ED6AFCCAB582029663CBF8B72",
+  "backend\\src\\test\\java\\com\\ltd\\task\\task\\controller\\TaskControllerIntegrationTest.java": "FAD83CA1B1D29A88CE9937860BBD7D81DD151DCD4B367EDFC7A57242F9DBAAC2",
+  "backend\\src\\test\\java\\com\\ltd\\task\\task\\controller\\TaskEvidenceTest.java": "E6C8B7461F10EB55E5FC8AC2B754FA4E6384190201048E08EB6B4C9BFDEB3E30",
+  "backend\\src\\test\\java\\com\\ltd\\task\\task\\domain\\TaskTest.java": "7EBB28BD9140D7782F22B7ACD1F28536F37D2872C2CA4DDE349633B3E60FB023",
+  "backend/pom.xml": "416EA3EF86C2207FFF149B960FA0460032C5CBB753E45B4111DB4971C5DEA3A3",
+  "tools/check-restart.ps1": "1BDB70018C8746264D2195D8BDCAE576C9AD00C63F851CA1DE299CF1B62B3025"
+}

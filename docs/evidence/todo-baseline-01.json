@@ -1,0 +1,1051 @@
+{
+  "schemaVersion" : 1,
+  "utc" : "2026-12-02T19:25:26.784301900Z",
+  "baseRevision" : "202187074dfc351d127b2658246ddd3697acfef2",
+  "dirty" : true,
+  "java" : "26.0.1",
+  "os" : "Windows 11 10.0",
+  "processors" : 28,
+  "layer" : "full Spring application context, MockMvc + isolated in-memory H2/JPA; not network HTTP/browser",
+  "timings" : {
+    "create" : {
+      "warmups" : 5,
+      "samples" : 50,
+      "preparedStatementSamples" : [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
+      "endingTasks" : 80,
+      "p95Ms" : 4.0768,
+      "medianMs" : 2.99565,
+      "startingTasksBeforeWarmup" : 25
+    },
+    "list" : {
+      "warmups" : 5,
+      "samples" : 50,
+      "preparedStatementSamples" : [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
+      "endingTasks" : 80,
+      "p95Ms" : 5.8381,
+      "medianMs" : 4.5491,
+      "startingTasksBeforeWarmup" : 80
+    },
+    "update" : {
+      "warmups" : 5,
+      "samples" : 50,
+      "preparedStatementSamples" : [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ],
+      "endingTasks" : 80,
+      "p95Ms" : 4.8319,
+      "medianMs" : 3.16735,
+      "startingTasksBeforeWarmup" : 80
+    },
+    "delete" : {
+      "warmups" : 5,
+      "samples" : 50,
+      "preparedStatementSamples" : [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ],
+      "endingTasks" : 80,
+      "p95Ms" : 2.1908,
+      "medianMs" : 1.37455,
+      "startingTasksBeforeWarmup" : 135
+    }
+  },
+  "samples" : [ {
+    "milliseconds" : 3.2059,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.4911,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7289,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.2669,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.9041,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.5851,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7812,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.3349,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.1014,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.0493,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.9976,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7513,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.8783,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7059,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 4.8766,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.1627,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.9937,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.452,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 4.4444,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.8375,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.888,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.3623,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.5853,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.0979,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.3637,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.1932,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.9432,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 4.0768,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.2758,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7555,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.6142,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.1344,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7668,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7361,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.4383,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7068,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.5423,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.0767,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.6366,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.5827,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.0795,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.8041,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.7527,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.2411,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.3214,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.0724,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.4606,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.5135,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 3.4603,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 2.1537,
+    "operation" : "create",
+    "preparedSqlStatements" : 1,
+    "status" : 201
+  }, {
+    "milliseconds" : 8.4333,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 6.1812,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.1709,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.6715,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.8381,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.3884,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.4769,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.5838,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.1035,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.7002,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.965,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.1261,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.4474,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.1625,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.4937,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.6373,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.4234,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.103,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.8721,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.7152,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8478,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.1111,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.0577,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.0368,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.6476,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.537,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8685,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.0768,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.8275,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.4817,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.9055,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8164,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.9854,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.6111,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.7276,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8569,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.0441,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.3963,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.914,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.2421,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.8168,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.8487,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.5612,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.6918,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.4979,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.7134,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.0444,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.8134,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.7196,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 5.5474,
+    "operation" : "list",
+    "preparedSqlStatements" : 1,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.8319,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8172,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.464,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8847,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.6414,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.1619,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.414,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.4425,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.3895,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.011,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.2688,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.995,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.9973,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.3202,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.6352,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.8554,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.6811,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.5381,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 11.3525,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 4.5824,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.0748,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 13.33,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.1068,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.5366,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.2139,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.2911,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.2814,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.7456,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.5259,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.8268,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.1867,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.1728,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.2706,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.0983,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.7677,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.6699,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.8102,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.3136,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.2154,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.6501,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.0325,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.8941,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.5459,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.1403,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.1815,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.1576,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 3.2265,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.7279,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 2.3445,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 1.9267,
+    "operation" : "update",
+    "preparedSqlStatements" : 2,
+    "status" : 200
+  }, {
+    "milliseconds" : 1.3894,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.5285,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 2.2676,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 2.1908,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.6976,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3318,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3491,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.5363,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3957,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.217,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.7479,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1982,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.2711,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.2978,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.4914,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3721,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.362,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.4358,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1953,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.183,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.6476,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 2.3856,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.2238,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3735,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3756,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.0878,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.7166,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.7966,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.6218,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.4745,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.2787,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1243,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.2426,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1961,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.5021,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1254,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.7321,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3168,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.0559,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 0.8611,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.38,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.4469,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.2243,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1205,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.5168,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.5997,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.6573,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.9948,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.3451,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  }, {
+    "milliseconds" : 1.1769,
+    "operation" : "delete",
+    "preparedSqlStatements" : 2,
+    "status" : 204
+  } ],
+  "sqlDefinition" : "Hibernate prepared statement counter delta around each MVC request; excludes later independent repository assertions, fixture setup and transaction controls; not network round trips.",
+  "limitations" : [ "Fictional small in-memory dataset, one local run; no deployed throughput or before/after improvement.", "Create/delete workloads change row counts; list fixture is fixed at 80 tasks. Raw starting/ending counts retained.", "Five warmups per operation then fifty measured operations; context startup and fixture setup excluded.", "SQL statistics enabled can add overhead; MockMvc serialization included, response parsing and repository verification excluded.", "Browser timezone/forms/refresh/repeated-click behavior not exercised." ]
+}
